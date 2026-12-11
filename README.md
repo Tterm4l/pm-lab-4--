@@ -10,11 +10,15 @@
 | <Амур Т.> | Менеджер проекта | @Tterm4l |
 | <Артур С.> | Аналитик предметной области | @mirtak |
 | <Антон Ф.> | Технический организатор | @fkstbfp |
+| <Радмир М.> | Руководитель рисков и решений | @rdmrmhm67671337228 |
 
 ## Ссылки
 
-- Доска проекта: <ссылка на GitHub Project>
+- Доска проекта: https://github.com/users/Tterm4l/projects/2
 - Устав проекта: [docs/charter.md](docs/charter.md)
+- Бизнес-обоснование: [docs/business-case.md](docs/business-case.md)
+- Стейкхолдеры и RACI: [docs/stakeholders.md](docs/stakeholders.md)
+- Командный договор: [docs/team-agreement.md](docs/team-agreement.md)
 - Задание ЛР 1: [docs/tasks/lab-1-assignment.md](docs/tasks/lab-1-assignment.md)
 
 ## Статус
