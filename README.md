@@ -14,7 +14,7 @@
 
 ## Ссылки
 
-- Доска проекта: <ссылка на GitHub Project>
+- Доска проекта: https://github.com/users/Tterm4l/projects/2
 - Устав проекта: [docs/charter.md](docs/charter.md)
 - Бизнес-обоснование: [docs/business-case.md](docs/business-case.md)
 - Стейкхолдеры и RACI: [docs/stakeholders.md](docs/stakeholders.md)
