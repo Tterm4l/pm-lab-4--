@@ -27,12 +27,12 @@
 
 | Слой | Файл | Источник | Объектов | Дата загрузки | Лицензия |
 |---|---|---|---|---|---|
-| Границы города | `processed/boundary.gpkg` | DS-01 OpenStreetMap | ЗАПОЛНИТЬ | ЗАПОЛНИТЬ | ODbL 1.0 |
-| Районы | `processed/districts.gpkg` | DS-01 OpenStreetMap | ЗАПОЛНИТЬ (ожидаем 7) | ЗАПОЛНИТЬ | ODbL 1.0 |
-| Жилые зоны | `processed/residential.gpkg` | DS-01 OpenStreetMap | ЗАПОЛНИТЬ | ЗАПОЛНИТЬ | ODbL 1.0 |
-| Станции (единый слой) | `processed/stations.gpkg` | DS-01, DS-02, DS-03, DS-04 | ЗАПОЛНИТЬ | ЗАПОЛНИТЬ | см. sources.md |
+| Границы города | `processed/boundary.gpkg` | DS-01 OpenStreetMap | 1 | 20.12.2026 | ODbL 1.0 |
+| Районы | `processed/districts.gpkg` | DS-01 OpenStreetMap | 7 | 20.12.2026 | ODbL 1.0 |
+| Жилые зоны | `processed/residential.gpkg` | DS-01 OpenStreetMap | 1619 | 20.12.2026 | ODbL 1.0 |
+| Станции (единый слой) | `processed/stations.gpkg` | DS-01, DS-04 (DS-02 и DS-03 дали 0) | 5 | 20.12.2026 | см. sources.md |
 | Население по районам | `manual/population_by_district.csv` | DS-05 Росстат | 7 | 16.12.2026 | ссылка на Росстат |
-| Посты Башгидромета | `manual/bashgidromet_pnz.csv` | DS-04 | 4 (с координатами: ЗАПОЛНИТЬ) | ЗАПОЛНИТЬ | ссылка на Башгидромет |
+| Посты Башгидромета | `manual/bashgidromet_pnz.csv` | DS-04 | 4 (с координатами: 4) | 20.12.2026 | ссылка на Башгидромет |
 
 Столбцы единого слоя станций: station_id, name, source, kind (official, amateur, unknown), parameters, last_seen, geometry.
 
