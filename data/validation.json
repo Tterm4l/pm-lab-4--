@@ -1,0 +1,12 @@
+{
+  "_comment": "Правила проверки слоёв в data/processed для scripts/validate_data.py (ЛР 4). Настроено под AirWatch Уфа.",
+  "crs": "EPSG:4326",
+  "bbox": [55.6, 54.4, 56.4, 55.1],
+  "max_file_mb": 10,
+  "layers": {
+    "boundary":    {"geometry": ["Polygon", "MultiPolygon"], "min_count": 1},
+    "districts":   {"geometry": ["Polygon", "MultiPolygon"], "min_count": 7, "id": ["osm_type", "osm_id"], "required": ["name"]},
+    "residential": {"geometry": ["Polygon", "MultiPolygon"], "min_count": 50, "id": ["osm_type", "osm_id"]},
+    "stations":    {"geometry": ["Point"], "min_count": 1, "id": ["station_id"], "required": ["source", "kind"]}
+  }
+}
